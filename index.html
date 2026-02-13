@@ -20,20 +20,17 @@ if (anual <= 416220)
 {
     impuesto = 0;
 }
-
-if (anual > 416220 && anual <= 624329)
+else if (anual <= 624329)
 {
     var excedente = anual - 416220;
     impuesto = excedente * 0.15;
 }
-
-if (anual > 624329 && anual <= 867123)
+else if (anual <= 867123)
 {
     var excedente2 = anual - 624329;
     impuesto = 31216 + (excedente2 * 0.20);
 }
-
-if (anual > 867123)
+else
 {
     var excedente3 = anual - 867123;
     impuesto = 79776 + (excedente3 * 0.25);
@@ -49,5 +46,3 @@ document.write("Retencion Mensual: " + mensual);
 
 </body>
 </html>
-
-
