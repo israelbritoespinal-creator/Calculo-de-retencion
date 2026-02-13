@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Retencion de impuestos</title>
+</head>
+<body>
+
+<script>
+
+var sueldo = prompt("Escribe tu sueldo mensual");
+var anual = sueldo * 12;
+var impuesto;
+
+if (anual <= 416220) {
+    impuesto = 0;
+}
+else if (anual > 416220 && anual <= 624329) {
+    impuesto = (anual - 416220) * 0.15;
+}
+else if (anual > 624329 && anual <= 867123) {
+    impuesto = 31216 + (anual - 624329) * 0.20;
+}
+else {
+    impuesto = 79776 + (anual - 867123) * 0.25;
+}
+
+var mensual = impuesto / 12;
+
+document.write("Sueldo Anual: " + anual + "<br>");
+document.write("Retencion Anual: " + impuesto + "<br>");
+document.write("Retencion Mensual: " + mensual);
+
+</script>
+
+</body>
+</html>
